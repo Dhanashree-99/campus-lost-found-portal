@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Lost &amp; Found Portal</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Lost &amp; Found Portal</h1>
+        <p>Report missing belongings, list found items, and track returns</p>
+    </header>
+
+    <main class="layout">
+        <!-- Form Section -->
+        <section class="panel">
+            <h2>Post a Report</h2>
+            <form id="itemForm">
+                <div class="field">
+                    <label for="reporterName">Your Name</label>
+                    <input type="text" id="reporterName" required placeholder="Enter your full name">
+                </div>
+
+                <div class="field">
+                    <label for="itemType">Report Type</label>
+                    <select id="itemType" required>
+                        <option value="Lost">Lost Item</option>
+                        <option value="Found">Found Item</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="itemName">Item Name</label>
+                    <input type="text" id="itemName" required placeholder="e.g., ID Card, USB Drive">
+                </div>
+
+                <div class="field">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" required placeholder="e.g., Seminar Hall, Canteen">
+                </div>
+
+                <div class="field">
+                    <label for="contactInfo">Contact (Email / Phone)</label>
+                    <input type="text" id="contactInfo" required placeholder="How should someone reach you?">
+                </div>
+
+                <div class="field">
+                    <label for="description">Description</label>
+                    <textarea id="description" rows="3" required placeholder="Color, brand, or identifying details..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Submit Report</button>
+            </form>
+        </section>
+
+        <!-- Listings Section -->
+        <section class="panel">
+            <div class="toolbar">
+                <h2>Recent Reports</h2>
+                <select id="typeFilter">
+                    <option value="All">All Types</option>
+                    <option value="Lost">Lost Only</option>
+                    <option value="Found">Found Only</option>
+                </select>
+            </div>
+            <div id="itemsContainer" class="items-grid">
+                <!-- Populated dynamically via app.js -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Campus Lost &amp; Found Portal | HTML5, CSS3, JS, PHP REST API &amp; MySQL</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
